@@ -103,6 +103,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Payments Canada Agentic Access](https://apis.io/agentic-access/payments-canada/payments-canada-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [AdmiResponse](https://apis.io/schemas/payments-canada/payments-canada-admi-response/)
+- [BalanceRequest](https://apis.io/schemas/payments-canada/payments-canada-balance-request/)
+- [BalanceResponse](https://apis.io/schemas/payments-canada/payments-canada-balance-response/)
+- [InterestRequest](https://apis.io/schemas/payments-canada/payments-canada-interest-request/)
+- [InterestResponse](https://apis.io/schemas/payments-canada/payments-canada-interest-response/)
+- [Master Extract Record](https://apis.io/schemas/payments-canada/payments-canada-master-extract-record/)
+- [MasterRecord](https://apis.io/schemas/payments-canada/payments-canada-master-record/)
+- [PacsResponse](https://apis.io/schemas/payments-canada/payments-canada-pacs-response/)
+- [ReceiveHeartbeat](https://apis.io/schemas/payments-canada/payments-canada-receive-heartbeat/)
+- [SendPayment](https://apis.io/schemas/payments-canada/payments-canada-send-payment/)
+- [SendStatusEnquiry](https://apis.io/schemas/payments-canada/payments-canada-send-status-enquiry/)
+- [Update Extract Record](https://apis.io/schemas/payments-canada/payments-canada-update-extract-record/)
+- [UpdatesRecord](https://apis.io/schemas/payments-canada/payments-canada-updates-record/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Payments Canada Context](https://apis.io/jsonld/payments-canada/payments-canada-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -128,6 +152,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Rtr Inbound Csp Heartbeat Api Overlay](https://apis.io/overlays/payments-canada/rtr-inbound-csp-heartbeat-api-overlay/)
 - [Rtr Inbound Participant Payment Api Overlay](https://apis.io/overlays/payments-canada/rtr-inbound-participant-payment-api-overlay/)
 - [Rtr Interest Report Api Overlay](https://apis.io/overlays/payments-canada/rtr-interest-report-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Payments Canada API Rules](https://apis.io/rules/payments-canada/payments-canada-rules/)
 
 #### Security (2)
 
@@ -156,18 +186,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 44.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Contract quality | 49.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 68.5 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 30.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -177,8 +207,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -192,8 +222,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 38.4** — Payments
+**Regulatory alignment 33.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/payments-canada/](https://apis.io/providers/payments-canada/).
 
